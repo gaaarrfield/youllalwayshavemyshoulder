@@ -1,0 +1,383 @@
+CREATE A FULLY IMMERSIVE, CINEMATIC, INTERACTIVE VALENTINE WEBSITE EXPERIENCE.
+
+THIS IS NOT A NORMAL WEBSITE.
+THIS IS A PLAYFUL, ROMANTIC, CHAOTIC, FLIRTY MINI-DIGITAL UNIVERSE.
+
+========================================================
+CORE VIBE
+========================================================
+
+Tone:
+- teenage poetic
+- mischievous confidence
+- playful flirting
+- warm and emotionally aware
+- slightly dramatic but self-aware
+- funny without trying too hard
+- personal
+- intimate
+- cinematic pacing
+- immersive transitions
+
+STRICTLY AVOID:
+- stiff english
+- robotic romance
+- cliché lines like “in a quiet way”
+- generic overused love quotes
+- cringe forced metaphors
+
+The writing must feel like:
+a boy who is confident, observant, slightly chaotic, obviously into her — but not officially dating yet.
+
+========================================================
+CONFIGURATION OBJECT
+========================================================
+
+const CONFIG = {
+  PASSWORD: "ra",
+  LOVE_NAME: "ra",
+  BG_MUSIC: "assets/nothing-bruno-major.mp3",
+  MUSIC_TITLE: "Nothing - Bruno Major",
+  CLUE_TEXT: "two letters. it’s literally your name. don’t overthink it.",
+  
+  ROMANTIC_LINES: [
+    "you have this way of showing up in my thoughts uninvited.",
+    "i swear you’ve upgraded my days without asking permission.",
+    "i used to be normal. then you started smiling at me.",
+    "you don’t even try and somehow you still win.",
+    "i pretend i’m chill but internally? chaos.",
+    "it’s unfair how naturally you glow.",
+    "i think about you in the most random moments and blame you for it."
+  ]
+};
+
+========================================================
+STRUCTURE — FULL EXPERIENCE FLOW
+========================================================
+
+SCENE 1 — PASSWORD GATE (PLAYFUL TENSION)
+SCENE 2 — HEART ACCESS TERMINAL
+SCENE 3 — DO YOU LOVE ME CHAOS INTERFACE
+SCENE 4 — FLIRTY STORY CAROUSEL
+SCENE 5 — MINI INTERACTION LAB
+SCENE 6 — LOVE LEVEL SYSTEM
+SCENE 7 — PHOTO MEMORY GALLERY
+SCENE 8 — INCOMING CALL: YOUR FUTURE GIRLFRIEND
+SCENE 9 — LIE DETECTOR MODE
+SCENE 10 — FUTURE TIMELINE SIMULATION
+SCENE 11 — FINAL CONFESSION CINEMATIC
+SCENE 12 — SECRET ENDING
+SCENE 13 — REPLAY MODE
+
+========================================================
+SCENE 1 — PASSWORD GATE
+========================================================
+
+Visual:
+- soft pink to purple animated gradient
+- floating blurred hearts
+- glassmorphism card centered
+- smooth fade-in
+
+Text:
+“i made something for you.”
+pause animation
+“but you have to unlock it.”
+
+Input field
+Unlock button
+Clue button
+
+If wrong password:
+- input shakes
+- random teasing messages:
+  “nope.”
+  “wrong.”
+  “try again.”
+  “it’s literally you.”
+  “don’t panic.”
+
+If correct:
+Screen fades to black.
+Heartbeat sound plays once.
+Transition to terminal scene.
+
+========================================================
+SCENE 2 — HEART ACCESS TERMINAL
+========================================================
+
+Dark interface with typewriter animation:
+
+> initializing emotional protocol...
+> scanning conversation history...
+> calculating smile frequency...
+> checking eye contact duration...
+> evaluating heart stability...
+> status: compromised.
+> reason: her.
+> access granted ❤️
+
+Music fades in here (Nothing - Bruno Major).
+
+Add subtle pulse glow synced to music.
+
+========================================================
+SCENE 3 — DO YOU LOVE ME
+========================================================
+
+Minimal white screen.
+
+Text large:
+“do you love me?”
+
+Buttons:
+YES ❤️
+NO 💔
+
+Behavior:
+- NO runs away from cursor (position randomize)
+- YES slowly increases size over time
+- After 7 seconds idle:
+  small text appears:
+  “why are you thinking this hard?”
+
+If NO clicked:
+- glitch animation
+- text changes to:
+  “that’s illegal.”
+- NO button deleted permanently
+- YES glows + bounce animation
+- new subtext:
+  “be serious.”
+
+If YES clicked:
+- confetti
+- floating hearts
+- text changes:
+  “i knew it.”
+- continue button appears
+
+========================================================
+SCENE 4 — FLIRTY STORY SLIDES
+========================================================
+
+Each slide:
+Full-screen centered text
+Subtle motion background
+Fade transition
+
+Slides example content:
+
+Slide 1:
+“you walked in like it was nothing.”
+“and somehow everything shifted.”
+
+Slide 2:
+“i blame you.”
+“for the way my mood upgrades when you text.”
+
+Slide 3:
+“i don’t even try to be obvious.”
+“but i’m pretty sure i fail.”
+
+Slide 4:
+“you make normal feel cinematic.”
+
+Navigation:
+Next / Back
+Swipe on mobile
+Progress indicator dots
+
+Hover next button:
+tooltip: “keep going.”
+
+========================================================
+SCENE 5 — MINI INTERACTION LAB
+========================================================
+
+SECTION TITLE:
+“research purposes only.”
+
+1) “press if you think i’m cute.”
+Counter increases.
+At 5:
+“wow. obsessed.”
+At 10:
+“okay relax.”
+
+2) Rate my flirting (slider 1–10)
+Dynamic reactions:
+1–3: “that hurt.”
+4–6: “i’ll improve.”
+7–9: “oh?”
+10: “wedding playlist loading.”
+
+3) Click floating hearts to unlock secret
+After 12 clicks:
+Popup:
+“you unlocked one free hug.”
+
+========================================================
+SCENE 6 — LOVE LEVEL SYSTEM
+========================================================
+
+Top corner bar:
+“love level: 14%”
+
+Increases when:
+- clicking yes
+- interacting
+- uploading photos
+- staying longer
+
+At 100%:
+Bar glows.
+Text:
+“maxed.”
+Subtext:
+“dangerous levels detected.”
+
+========================================================
+SCENE 7 — PHOTO MEMORY GALLERY
+========================================================
+
+Header:
+“i wanted somewhere for our moments.”
+
+Upload multiple images
+Preview grid
+Click = fullscreen modal
+Soft caption overlay:
+“this one stays.”
+
+Slideshow mode
+Auto fade transition
+Light romantic blur background
+
+========================================================
+SCENE 8 — INCOMING CALL
+========================================================
+
+Phone UI appears.
+
+Incoming call:
+“your future girlfriend ❤️”
+
+Buttons:
+Accept
+Decline
+
+If decline:
+Call again after 4 seconds.
+
+If accept:
+Dialogue appears like chat bubbles:
+
+“hi.”
+“yeah.”
+“just calling to say you look cute today.”
+“okay bye.”
+
+Then fades out.
+
+========================================================
+SCENE 9 — LIE DETECTOR
+========================================================
+
+Scanner animation line moving horizontally.
+
+Question:
+“are you smiling right now?”
+
+Buttons:
+yes
+no
+
+If no:
+“lie detected.”
+If yes:
+“i knew it.”
+
+========================================================
+SCENE 10 — FUTURE TIMELINE
+========================================================
+
+Animated horizontal timeline:
+
+2024 — “we met.”
+2025 — “still laughing.”
+2026 — “still here.”
+2027 — “dangerously attached.”
+
+Playful tone. Not too serious.
+
+========================================================
+SCENE 11 — FINAL CONFESSION
+========================================================
+
+Music volume slightly increases.
+
+Black background.
+Soft glow text fade-in:
+
+“okay.”
+pause
+“i’ll say it.”
+pause
+“i like you.”
+pause
+“like… actually.”
+pause
+“and i’m not pretending it’s casual.”
+pause
+“happy valentine’s day.”
+
+Hearts float upward slowly.
+
+========================================================
+SCENE 12 — SECRET IDLE
+========================================================
+
+If idle 15 seconds:
+small text bottom appears:
+
+“you’re still here.”
+“i like that.”
+
+========================================================
+SCENE 13 — REPLAY
+========================================================
+
+Button:
+“again?”
+
+Resets experience
+Keeps uploaded photos in memory
+
+========================================================
+GLOBAL FEATURES
+========================================================
+
+- Cursor leaves tiny fading heart trail
+- Music control (mute + volume slider)
+- Smooth fade transitions between scenes
+- Glassmorphism UI
+- Fully responsive (mobile priority)
+- No backend
+- Clean semantic HTML
+- Organized JS functions
+- Comments explaining how to:
+   - change password
+   - change music file
+   - deploy to GitHub Pages / Netlify
+
+========================================================
+OUTPUT RULE
+========================================================
+
+OUTPUT FULL COMPLETE index.html FILE ONLY.
+NO EXPLANATION.
+NO EXTRA TEXT.
+CLEAN CODE.
+FULLY FUNCTIONAL.
+NO ERRORS.
